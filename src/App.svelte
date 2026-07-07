@@ -204,7 +204,7 @@
 
                 <p>
                     <span style="color: var(--orange);">—</span>
-                    <span style="font-size: 0.9em;">idk what this is called</span>
+                    <span style="font-size: 0.9em;">"Subscript Multiplier"</span>
                 </p>
             </div>
         </div>
